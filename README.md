@@ -2,8 +2,9 @@
 
 KameraLink ist eine deutschsprachige Android-App für die **ABUS Akku-Cam PPIC90010** mit separater Mini-Basisstation. Für Livebild und Archiv genügt das lokale WLAN. Ein Internetzugang ist dafür nicht erforderlich.
 
-**[KameraLink 1.1.0 für Android herunterladen](https://github.com/ShakieVan/KameraLink/releases/download/v1.1.0/KameraLink-1.1.0.apk)**  
-[Versionshinweise](https://github.com/ShakieVan/KameraLink/releases/tag/v1.1.0) · [SHA-256-Prüfsumme](https://github.com/ShakieVan/KameraLink/releases/download/v1.1.0/KameraLink-1.1.0.apk.sha256)
+**[KameraLink 1.2.0 für Android herunterladen](https://github.com/ShakieVan/KameraLink/releases/download/v1.2.0/KameraLink-1.2.0.apk)**
+
+[Versionshinweise](https://github.com/ShakieVan/KameraLink/releases/tag/v1.2.0) · [SHA-256-Prüfsumme](https://github.com/ShakieVan/KameraLink/releases/download/v1.2.0/KameraLink-1.2.0.apk.sha256)
 
 ## Voraussetzungen
 
@@ -14,9 +15,17 @@ KameraLink ist eine deutschsprachige Android-App für die **ABUS Akku-Cam PPIC90
 
 ## Installation
 
-1. Lade die Datei **KameraLink-1.1.0.apk** auf dein Handy und öffne sie. Bei einem Update installiere sie direkt über die vorhandene Version. Eine Deinstallation löscht die in KameraLink gespeicherten Zugänge und die lokale Bibliothekskopie.
+1. Lade die Datei **KameraLink-1.2.0.apk** auf dein Handy und öffne sie. Bei einem Update installiere sie direkt über die vorhandene Version. Eine Deinstallation löscht die in KameraLink gespeicherten Zugänge und die lokale Bibliothekskopie.
 2. Öffne KameraLink. Wenn die Gerätebibliothek fehlt, wähle unter „Einstellungen → App & Bibliothek“ die Option „Bibliothek lokal behalten“ oder „Bibliothek aus APK importieren“.
 3. Ist die Basis schon im WLAN eingerichtet, wähle „Vorhandene Basis verbinden“ oder übertrage den Zugang von deinem bisherigen Handy. Für den Handywechsel ist kein Werksreset nötig.
+
+## App-Updates ab 1.2.0
+
+Nach der Installation von 1.2.0 findest du künftige Versionen unter **Einstellungen → App-Updates**. Wenn ein Update bereitsteht, erscheint auf der Startseite „Einstellungen · Update“.
+
+Beim Öffnen der App prüft KameraLink standardmäßig höchstens alle 24 Stunden auf GitHub, ob eine neue Version verfügbar ist. Die automatische Suche nutzt nur eine ungetaktete Internetverbindung. Du kannst sie ausschalten und bei Bedarf selbst auf „Nach Updates suchen“ tippen. Livebild und Archiv funktionieren weiterhin im lokalen WLAN ohne Internet.
+
+Tippe bei einer neuen Version auf „Herunterladen“. KameraLink prüft die APK einschließlich Prüfsumme und Signatur. Erlaube bei Bedarf in Android die Installation aus dieser Quelle. Kehre dann zu KameraLink zurück, tippe auf „Installieren“ und bestätige das Update in Android.
 
 ## Handywechsel mit zwei QR-Codes
 
